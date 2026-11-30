@@ -4,6 +4,7 @@ A Feature Vector Generation Package for lncRNA-miRNA Interaction Probability
 
 [![pypi](https://img.shields.io/pypi/v/compgenlnc.svg)](https://pypi.org/project/compgenlnc/)
 [![GitHub License](https://img.shields.io/github/license/CompGen-lnc/CompGenlnc)](https://github.com/CompGen-lnc/CompGenlnc/blob/main/LICENSE)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://compgen-lnc.github.io/CompGenlnc/)
 
 ## Introduction
 

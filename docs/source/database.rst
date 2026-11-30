@@ -297,8 +297,8 @@ focusing on the biologically relevant interaction interface.
 2D Substructure Extractor
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The analysis is restricted to structural motifs whose position indices fall
-within the [start, end] interval identified by miRanda. Only motifs overlapping
+The analysis is restricted to structural loops whose position indices fall
+within the [start, end] interval identified by miRanda. Only loops overlapping
 this window are included in computation:
 
 .. rubric:: Binding Site MFE
